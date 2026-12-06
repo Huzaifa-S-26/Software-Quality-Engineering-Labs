@@ -1,0 +1,2 @@
+Button Text: Will enable 5 seconds
+Implicit Wait Exercise Passed!

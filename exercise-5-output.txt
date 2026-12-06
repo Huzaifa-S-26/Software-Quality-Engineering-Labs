@@ -1,0 +1,4 @@
+Male Selected: True
+Male Selected After Female Click: False
+Female Selected: True
+Exercise 5 Passed Successfully!

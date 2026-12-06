@@ -1,0 +1,4 @@
+Initial Checkbox State: False
+After First Click: True
+After Second Click: False
+Exercise 4 Passed Successfully!
