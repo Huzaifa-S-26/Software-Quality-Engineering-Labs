@@ -1,0 +1,10 @@
+0 Error
+25 Accepted
+75 Error
+17 Error
+18 Accepted
+19 Accepted
+59 Accepted
+60 Accepted
+61 Error
+-5 Error

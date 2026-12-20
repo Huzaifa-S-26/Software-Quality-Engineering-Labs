@@ -1,2 +1,3 @@
-Alert Text: You clicked a button
-Alert Accepted Successfully!
+wikipedia_screenshot.png saved successfully!
+python_screenshot.png saved successfully!
+selenium_screenshot.png saved successfully!

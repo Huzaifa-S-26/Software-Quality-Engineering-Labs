@@ -1,3 +1,1 @@
-Confirm Text: Do you confirm action?
-Confirmation Dismissed Successfully!
-Page Result: You selected Cancel
+Header screenshot saved successfully!

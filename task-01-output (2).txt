@@ -1,0 +1,7 @@
+firstName Border Color: rgb(220, 53, 69)
+firstName Value:
+lastName Border Color: rgb(220, 53, 69)
+lastName Value:
+userNumber Border Color: rgb(220, 53, 69)
+userNumber Value:
+Required field validation test completed.
